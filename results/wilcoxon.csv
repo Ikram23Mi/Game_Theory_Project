@@ -1,0 +1,7 @@
+﻿problem,algorithm_a,algorithm_b,median_a,median_b,p_value,winner
+Rastrigin,AG + jeu,AG classique (uniforme),0.04683921928757684,0.13227107221459278,2.60770320892334e-08,AG + jeu
+Rastrigin,AG + jeu,AG + hasard,0.04683921928757684,1.2641663106342733,1.862645149230957e-09,AG + jeu
+Rosenbrock,AG + jeu,AG classique (uniforme),7.786251095014727,7.550623370758247,0.17059839516878128,aucun
+Rosenbrock,AG + jeu,AG + hasard,7.786251095014727,8.232406143882447,0.3598779272288084,aucun
+Sac à dos,AG + jeu,AG classique (uniforme),4445.5,4442.0,0.885406154696563,aucun
+Sac à dos,AG + jeu,AG + hasard,4445.5,4445.0,0.635983344657196,aucun
